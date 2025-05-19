@@ -29,6 +29,10 @@ If your DNS is pointed to Flywheel, sufficient time has passed for propagation, 
 1. In your Flywheel Dashboard, go to the site’s **Overview** tab.
 2. In the **Domains** card, hover over the three-dot icon and click **Update DNS** to view the required DNS records.
 
+![Demo GIF](https://raw.githubusercontent.com/jwhendershott/domain-verificaiton-doc/blob/main/assets/0519.gif)
+
+![0519](https://github.com/user-attachments/assets/9443fa63-51d2-46ad-9e49-2b365f1a09e3)
+
 > 📝 **Note:** If you're prompted to log in to your DNS provider, click **I’LL UPDATE MY DNS MANUALLY**. This won’t make any changes but will allow you to view the DNS records needed to point your domain.
 
 ---
@@ -74,6 +78,8 @@ While this is a general guide to updating TXT records, we also provide registrar
 ## Verifying Connection
 
 Once your TXT record has been added or updated and the change has propagated, the **DNS status** in your **Domains** card should update to **Connected**, and your site should begin loading at your domain.
+
+![dashboard](https://github.com/user-attachments/assets/38cea527-8455-485c-a45d-a41863aef6b4)
 
 ---
 
